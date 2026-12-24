@@ -21,6 +21,8 @@ header p{font-size:max(15px,calc(var(--u)*22))}
 .scena:has(.zona:hover) .disco:not(:has(.zona:hover)) .nome{opacity:.35}
 .via .scelto img{transform:scale(1.35);opacity:0;transition:transform .55s ease-in,opacity .3s .22s}
 .via .buio{opacity:1;transition:opacity .5s}
+/* Finestre quasi quadrate: il tavolo sfuma nel buio sopra e sotto */
+@media(max-aspect-ratio:27/20){.legno{-webkit-mask-image:linear-gradient(transparent,#000 13%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 13%,#000 86%,transparent)}}
 /* Telefono e finestre strette: i dischi uno sotto l'altro */
 @media(max-aspect-ratio:1/1){
   body{height:auto;overflow:auto;background:#2a150b url(img/legno-telefono.jpg) center top/100% auto repeat-y}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoritratto in tre dischi, Martino Pirella</title>
+<meta name="theme-color" content="#2a150b">
+<meta name="description" content="Autoritratto in tre dischi, di Martino Pirella: Le foto mai scattate, Nuove parole, Welcome to Myself.">
+<link rel="canonical" href="https://autoritratto.martinopirella.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://autoritratto.martinopirella.com/">
+<meta property="og:title" content="Autoritratto in tre dischi">
+<meta property="og:description" content="Martino Pirella. Il bambino e il ragazzo, l’uomo di quarant’anni, l’uomo di oggi.">
+<meta property="og:image" content="https://autoritratto.martinopirella.com/img/anteprima.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icona.png">
+<link rel="stylesheet" href="stile.css?v=1">
+</head>
+<body>
+<main class="scena">
+  <div class="legno"></div><div class="buio"></div>
+  <header><h1>Autoritratto in tre dischi</h1><p>Martino Pirella</p></header>
+  <a class="disco" href="https://fotomaiscattate.martinopirella.com" style="--x:1.107%;--y:15.820%;--w:33.887%;--c:18.49%">
+    <span class="zona" style="clip-path:polygon(1.17% 33.20%,4.04% 32.23%,4.23% 29.30%,5.53% 25.39%,7.49% 21.48%,10.42% 18.07%,13.67% 16.31%,16.93% 15.92%,20.83% 16.89%,24.41% 19.73%,27.02% 23.44%,28.65% 27.73%,31.32% 27.34%,34.90% 73.93%,2.86% 80.27%)"></span>
+    <img src="img/le-foto-mai-scattate.webp" width="1041" height="1327" alt="">
+    <span class="nome"><b>Il bambino e il ragazzo</b><em>Le foto mai scattate</em></span>
+  </a>
+  <a class="disco" href="https://nuoveparole.martinopirella.com" style="--x:34.505%;--y:11.426%;--w:30.827%;--c:49.93%">
+    <span class="zona" style="clip-path:polygon(35.09% 25.59%,37.76% 25.59%,38.41% 22.46%,40.36% 18.07%,43.29% 14.16%,46.55% 12.11%,50.00% 11.52%,53.52% 12.11%,56.97% 14.45%,59.90% 18.55%,61.72% 22.95%,62.37% 25.88%,65.23% 25.88%,64.84% 69.92%,34.57% 69.73%)"></span>
+    <img src="img/nuove-parole.webp" width="947" height="1205" alt="">
+    <span class="nome"><b>L’uomo di quarant’anni</b><em>Nuove parole</em></span>
+  </a>
+  <a class="disco" href="https://welcometomyself.martinopirella.com" style="--x:63.737%;--y:14.648%;--w:35.384%;--c:80.21%">
+    <span class="zona" style="clip-path:polygon(68.68% 27.83%,70.96% 28.42%,71.94% 24.41%,74.22% 19.53%,77.47% 16.31%,80.73% 14.94%,83.53% 14.65%,86.91% 15.43%,90.49% 17.87%,93.42% 21.97%,95.38% 27.34%,96.35% 34.18%,99.02% 34.86%,95.90% 82.32%,63.87% 74.51%)"></span>
+    <img src="img/welcome-to-myself.webp" width="1087" height="1393" alt="">
+    <span class="nome"><b>L’uomo di oggi</b><em>Welcome to Myself</em></span>
+  </a>
+</main>
+<script>
+document.querySelectorAll(".disco").forEach(function(a){a.addEventListener("click",function(e){
+  if(e.metaKey||e.ctrlKey||e.shiftKey||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  e.preventDefault();a.classList.add("scelto");document.body.classList.add("via");setTimeout(function(){location.href=a.href},520)})});
+addEventListener("pageshow",function(){document.body.classList.remove("via");document.querySelectorAll(".scelto").forEach(function(a){a.classList.remove("scelto")})});
+</script>
+</body>
+</html>
